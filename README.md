@@ -31,8 +31,8 @@ A contagem é **insensível a maiúsculas/minúsculas** e **remove acentos** ant
 ### Aplicação Windows Forms (`Form1.cs`)
 
 * **Interface Gráfica Amigável:** Permite que o usuário insira o texto em uma caixa de texto.
-* **Botão "Contar":** Ao clicar, exibe o resultado da contagem de buracos em um rótulo na própria interface.
-* **Botão "Salvar":** Permite salvar o texto digitado e o resultado da contagem em um arquivo `Saida.txt` na mesma pasta da aplicação.
+* **Botão "Contar Buracos":** Ao clicar, exibe o resultado da contagem de buracos em um rótulo na própria interface.
+* **Botão "Salvar resultado em txt":** Permite salvar o texto digitado e o resultado da contagem em um arquivo `Saida.txt` na mesma pasta da aplicação.
 * **Tratamento de Erros:** Inclui tratamento básico de erros para a operação de salvamento de arquivo.
 
 ---
