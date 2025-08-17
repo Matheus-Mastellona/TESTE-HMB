@@ -1,0 +1,44 @@
+C:\Users\mathe\Codigos\aplicacoes_em_c#\TesteHMB\TesteHMB\bin\Debug\net8.0\TesteHMB.exe
+C:\Users\mathe\Codigos\aplicacoes_em_c#\TesteHMB\TesteHMB\bin\Debug\net8.0\TesteHMB.deps.json
+C:\Users\mathe\Codigos\aplicacoes_em_c#\TesteHMB\TesteHMB\bin\Debug\net8.0\TesteHMB.runtimeconfig.json
+C:\Users\mathe\Codigos\aplicacoes_em_c#\TesteHMB\TesteHMB\bin\Debug\net8.0\TesteHMB.dll
+C:\Users\mathe\Codigos\aplicacoes_em_c#\TesteHMB\TesteHMB\bin\Debug\net8.0\TesteHMB.pdb
+C:\Users\mathe\Codigos\aplicacoes_em_c#\TesteHMB\TesteHMB\obj\Debug\net8.0\TesteHMB.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mathe\Codigos\aplicacoes_em_c#\TesteHMB\TesteHMB\obj\Debug\net8.0\TesteHMB.AssemblyInfoInputs.cache
+C:\Users\mathe\Codigos\aplicacoes_em_c#\TesteHMB\TesteHMB\obj\Debug\net8.0\TesteHMB.AssemblyInfo.cs
+C:\Users\mathe\Codigos\aplicacoes_em_c#\TesteHMB\TesteHMB\obj\Debug\net8.0\TesteHMB.csproj.CoreCompileInputs.cache
+C:\Users\mathe\Codigos\aplicacoes_em_c#\TesteHMB\TesteHMB\obj\Debug\net8.0\TesteHMB.dll
+C:\Users\mathe\Codigos\aplicacoes_em_c#\TesteHMB\TesteHMB\obj\Debug\net8.0\refint\TesteHMB.dll
+C:\Users\mathe\Codigos\aplicacoes_em_c#\TesteHMB\TesteHMB\obj\Debug\net8.0\TesteHMB.pdb
+C:\Users\mathe\Codigos\aplicacoes_em_c#\TesteHMB\TesteHMB\obj\Debug\net8.0\TesteHMB.genruntimeconfig.cache
+C:\Users\mathe\Codigos\aplicacoes_em_c#\TesteHMB\TesteHMB\obj\Debug\net8.0\ref\TesteHMB.dll
+C:\Users\mathe\Codigos\TESTE-HMB\Windows Form\TesteHMB\bin\Debug\net8.0\TesteHMB.exe
+C:\Users\mathe\Codigos\TESTE-HMB\Windows Form\TesteHMB\bin\Debug\net8.0\TesteHMB.deps.json
+C:\Users\mathe\Codigos\TESTE-HMB\Windows Form\TesteHMB\bin\Debug\net8.0\TesteHMB.runtimeconfig.json
+C:\Users\mathe\Codigos\TESTE-HMB\Windows Form\TesteHMB\bin\Debug\net8.0\TesteHMB.dll
+C:\Users\mathe\Codigos\TESTE-HMB\Windows Form\TesteHMB\bin\Debug\net8.0\TesteHMB.pdb
+C:\Users\mathe\Codigos\TESTE-HMB\Windows Form\TesteHMB\obj\Debug\net8.0\TesteHMB.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mathe\Codigos\TESTE-HMB\Windows Form\TesteHMB\obj\Debug\net8.0\TesteHMB.AssemblyInfoInputs.cache
+C:\Users\mathe\Codigos\TESTE-HMB\Windows Form\TesteHMB\obj\Debug\net8.0\TesteHMB.AssemblyInfo.cs
+C:\Users\mathe\Codigos\TESTE-HMB\Windows Form\TesteHMB\obj\Debug\net8.0\TesteHMB.csproj.CoreCompileInputs.cache
+C:\Users\mathe\Codigos\TESTE-HMB\Windows Form\TesteHMB\obj\Debug\net8.0\TesteHMB.sourcelink.json
+C:\Users\mathe\Codigos\TESTE-HMB\Windows Form\TesteHMB\obj\Debug\net8.0\TesteHMB.dll
+C:\Users\mathe\Codigos\TESTE-HMB\Windows Form\TesteHMB\obj\Debug\net8.0\refint\TesteHMB.dll
+C:\Users\mathe\Codigos\TESTE-HMB\Windows Form\TesteHMB\obj\Debug\net8.0\TesteHMB.pdb
+C:\Users\mathe\Codigos\TESTE-HMB\Windows Form\TesteHMB\obj\Debug\net8.0\TesteHMB.genruntimeconfig.cache
+C:\Users\mathe\Codigos\TESTE-HMB\Windows Form\TesteHMB\obj\Debug\net8.0\ref\TesteHMB.dll
+C:\Users\mathe\Codigos\TESTE-HMB\Console\TesteHMB\bin\Debug\net8.0\TesteHMB.exe
+C:\Users\mathe\Codigos\TESTE-HMB\Console\TesteHMB\bin\Debug\net8.0\TesteHMB.deps.json
+C:\Users\mathe\Codigos\TESTE-HMB\Console\TesteHMB\bin\Debug\net8.0\TesteHMB.runtimeconfig.json
+C:\Users\mathe\Codigos\TESTE-HMB\Console\TesteHMB\bin\Debug\net8.0\TesteHMB.dll
+C:\Users\mathe\Codigos\TESTE-HMB\Console\TesteHMB\bin\Debug\net8.0\TesteHMB.pdb
+C:\Users\mathe\Codigos\TESTE-HMB\Console\TesteHMB\obj\Debug\net8.0\TesteHMB.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mathe\Codigos\TESTE-HMB\Console\TesteHMB\obj\Debug\net8.0\TesteHMB.AssemblyInfoInputs.cache
+C:\Users\mathe\Codigos\TESTE-HMB\Console\TesteHMB\obj\Debug\net8.0\TesteHMB.AssemblyInfo.cs
+C:\Users\mathe\Codigos\TESTE-HMB\Console\TesteHMB\obj\Debug\net8.0\TesteHMB.csproj.CoreCompileInputs.cache
+C:\Users\mathe\Codigos\TESTE-HMB\Console\TesteHMB\obj\Debug\net8.0\TesteHMB.sourcelink.json
+C:\Users\mathe\Codigos\TESTE-HMB\Console\TesteHMB\obj\Debug\net8.0\TesteHMB.dll
+C:\Users\mathe\Codigos\TESTE-HMB\Console\TesteHMB\obj\Debug\net8.0\refint\TesteHMB.dll
+C:\Users\mathe\Codigos\TESTE-HMB\Console\TesteHMB\obj\Debug\net8.0\TesteHMB.pdb
+C:\Users\mathe\Codigos\TESTE-HMB\Console\TesteHMB\obj\Debug\net8.0\TesteHMB.genruntimeconfig.cache
+C:\Users\mathe\Codigos\TESTE-HMB\Console\TesteHMB\obj\Debug\net8.0\ref\TesteHMB.dll

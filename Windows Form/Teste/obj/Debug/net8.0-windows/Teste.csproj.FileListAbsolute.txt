@@ -1,0 +1,36 @@
+C:\Users\mathe\Codigos\aplicacoes_em_c#\Teste\Teste\bin\Debug\net8.0-windows\Teste.exe
+C:\Users\mathe\Codigos\aplicacoes_em_c#\Teste\Teste\bin\Debug\net8.0-windows\Teste.deps.json
+C:\Users\mathe\Codigos\aplicacoes_em_c#\Teste\Teste\bin\Debug\net8.0-windows\Teste.runtimeconfig.json
+C:\Users\mathe\Codigos\aplicacoes_em_c#\Teste\Teste\bin\Debug\net8.0-windows\Teste.dll
+C:\Users\mathe\Codigos\aplicacoes_em_c#\Teste\Teste\bin\Debug\net8.0-windows\Teste.pdb
+C:\Users\mathe\Codigos\aplicacoes_em_c#\Teste\Teste\obj\Debug\net8.0-windows\Teste.Form1.resources
+C:\Users\mathe\Codigos\aplicacoes_em_c#\Teste\Teste\obj\Debug\net8.0-windows\Teste.csproj.GenerateResource.cache
+C:\Users\mathe\Codigos\aplicacoes_em_c#\Teste\Teste\obj\Debug\net8.0-windows\Teste.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mathe\Codigos\aplicacoes_em_c#\Teste\Teste\obj\Debug\net8.0-windows\Teste.AssemblyInfoInputs.cache
+C:\Users\mathe\Codigos\aplicacoes_em_c#\Teste\Teste\obj\Debug\net8.0-windows\Teste.AssemblyInfo.cs
+C:\Users\mathe\Codigos\aplicacoes_em_c#\Teste\Teste\obj\Debug\net8.0-windows\Teste.csproj.CoreCompileInputs.cache
+C:\Users\mathe\Codigos\aplicacoes_em_c#\Teste\Teste\obj\Debug\net8.0-windows\Teste.dll
+C:\Users\mathe\Codigos\aplicacoes_em_c#\Teste\Teste\obj\Debug\net8.0-windows\refint\Teste.dll
+C:\Users\mathe\Codigos\aplicacoes_em_c#\Teste\Teste\obj\Debug\net8.0-windows\Teste.pdb
+C:\Users\mathe\Codigos\aplicacoes_em_c#\Teste\Teste\obj\Debug\net8.0-windows\Teste.genruntimeconfig.cache
+C:\Users\mathe\Codigos\aplicacoes_em_c#\Teste\Teste\obj\Debug\net8.0-windows\ref\Teste.dll
+C:\Users\mathe\Codigos\TESTE-HMB\Console\Teste\obj\Debug\net8.0-windows\Teste.Form1.resources
+C:\Users\mathe\Codigos\TESTE-HMB\Console\Teste\obj\Debug\net8.0-windows\Teste.csproj.GenerateResource.cache
+C:\Users\mathe\Codigos\TESTE-HMB\Console\Teste\obj\Debug\net8.0-windows\Teste.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mathe\Codigos\TESTE-HMB\Console\Teste\obj\Debug\net8.0-windows\Teste.AssemblyInfoInputs.cache
+C:\Users\mathe\Codigos\TESTE-HMB\Console\Teste\obj\Debug\net8.0-windows\Teste.AssemblyInfo.cs
+C:\Users\mathe\Codigos\TESTE-HMB\Console\Teste\obj\Debug\net8.0-windows\Teste.csproj.CoreCompileInputs.cache
+C:\Users\mathe\Codigos\TESTE-HMB\Console\Teste\obj\Debug\net8.0-windows\Teste.sourcelink.json
+C:\Users\mathe\Codigos\TESTE-HMB\Console\Teste\obj\Debug\net8.0-windows\Teste.dll
+C:\Users\mathe\Codigos\TESTE-HMB\Console\Teste\obj\Debug\net8.0-windows\refint\Teste.dll
+C:\Users\mathe\Codigos\TESTE-HMB\Console\Teste\obj\Debug\net8.0-windows\Teste.pdb
+C:\Users\mathe\Codigos\TESTE-HMB\Windows Form\Teste\obj\Debug\net8.0-windows\Teste.Form1.resources
+C:\Users\mathe\Codigos\TESTE-HMB\Windows Form\Teste\obj\Debug\net8.0-windows\Teste.csproj.GenerateResource.cache
+C:\Users\mathe\Codigos\TESTE-HMB\Windows Form\Teste\obj\Debug\net8.0-windows\Teste.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mathe\Codigos\TESTE-HMB\Windows Form\Teste\obj\Debug\net8.0-windows\Teste.AssemblyInfoInputs.cache
+C:\Users\mathe\Codigos\TESTE-HMB\Windows Form\Teste\obj\Debug\net8.0-windows\Teste.AssemblyInfo.cs
+C:\Users\mathe\Codigos\TESTE-HMB\Windows Form\Teste\obj\Debug\net8.0-windows\Teste.csproj.CoreCompileInputs.cache
+C:\Users\mathe\Codigos\TESTE-HMB\Windows Form\Teste\obj\Debug\net8.0-windows\Teste.sourcelink.json
+C:\Users\mathe\Codigos\TESTE-HMB\Windows Form\Teste\obj\Debug\net8.0-windows\Teste.dll
+C:\Users\mathe\Codigos\TESTE-HMB\Windows Form\Teste\obj\Debug\net8.0-windows\refint\Teste.dll
+C:\Users\mathe\Codigos\TESTE-HMB\Windows Form\Teste\obj\Debug\net8.0-windows\Teste.pdb
